@@ -1,0 +1,150 @@
+[{
+  "_id": {
+    "$oid": "68374ecf5efab1bdb7eaba0c"
+  },
+  "name": "Laptop",
+  "category": "Electronics",
+  "price": 1200,
+  "stock": 10,
+  "createdAt": "2024-05-28T10:00:00.000Z"
+},
+{
+  "_id": {
+    "$oid": "68374ecf5efab1bdb7eaba0d"
+  },
+  "name": "Phone",
+  "category": "Electronics",
+  "price": 800,
+  "stock": 20,
+  "createdAt": "2024-05-28T10:00:00.000Z"
+},
+{
+  "_id": {
+    "$oid": "68374ecf5efab1bdb7eaba0e"
+  },
+  "name": "Tablet",
+  "category": "Electronics",
+  "price": 600,
+  "stock": 15,
+  "createdAt": "2024-05-28T10:00:00.000Z"
+},
+{
+  "_id": {
+    "$oid": "68374ecf5efab1bdb7eaba0f"
+  },
+  "name": "Headphones",
+  "category": "Electronics",
+  "price": 150,
+  "stock": 25,
+  "createdAt": "2024-05-28T10:00:00.000Z"
+},
+{
+  "_id": {
+    "$oid": "68374ecf5efab1bdb7eaba10"
+  },
+  "name": "Smartwatch",
+  "category": "Electronics",
+  "price": 300,
+  "stock": 18,
+  "createdAt": "2024-05-28T10:00:00.000Z"
+},
+{
+  "_id": {
+    "$oid": "68374ecf5efab1bdb7eaba11"
+  },
+  "name": "Shoes",
+  "category": "Fashion",
+  "price": 100,
+  "stock": 15,
+  "createdAt": "2024-05-28T10:00:00.000Z"
+},
+{
+  "_id": {
+    "$oid": "68374ecf5efab1bdb7eaba12"
+  },
+  "name": "T-Shirt",
+  "category": "Fashion",
+  "price": 30,
+  "stock": 50,
+  "createdAt": "2024-05-28T10:00:00.000Z"
+},
+{
+  "_id": {
+    "$oid": "68374ecf5efab1bdb7eaba13"
+  },
+  "name": "Jeans",
+  "category": "Fashion",
+  "price": 60,
+  "stock": 40,
+  "createdAt": "2024-05-28T10:00:00.000Z"
+},
+{
+  "_id": {
+    "$oid": "68374ecf5efab1bdb7eaba14"
+  },
+  "name": "Jacket",
+  "category": "Fashion",
+  "price": 120,
+  "stock": 12,
+  "createdAt": "2024-05-28T10:00:00.000Z"
+},
+{
+  "_id": {
+    "$oid": "68374ecf5efab1bdb7eaba15"
+  },
+  "name": "Sneakers",
+  "category": "Fashion",
+  "price": 90,
+  "stock": 30,
+  "createdAt": "2024-05-28T10:00:00.000Z"
+},
+{
+  "_id": {
+    "$oid": "68374ecf5efab1bdb7eaba16"
+  },
+  "name": "Backpack",
+  "category": "Accessories",
+  "price": 70,
+  "stock": 25,
+  "createdAt": "2024-05-28T10:00:00.000Z"
+},
+{
+  "_id": {
+    "$oid": "68374ecf5efab1bdb7eaba17"
+  },
+  "name": "Sunglasses",
+  "category": "Accessories",
+  "price": 50,
+  "stock": 35,
+  "createdAt": "2024-05-28T10:00:00.000Z"
+},
+{
+  "_id": {
+    "$oid": "68374ecf5efab1bdb7eaba18"
+  },
+  "name": "Watch",
+  "category": "Accessories",
+  "price": 200,
+  "stock": 10,
+  "createdAt": "2024-05-28T10:00:00.000Z"
+},
+{
+  "_id": {
+    "$oid": "68374ecf5efab1bdb7eaba19"
+  },
+  "name": "Blender",
+  "category": "Home Appliances",
+  "price": 150,
+  "stock": 8,
+  "createdAt": "2024-05-28T10:00:00.000Z"
+},
+{
+  "_id": {
+    "$oid": "68374ecf5efab1bdb7eaba1a"
+  },
+  "name": "Microwave",
+  "category": "Home Appliances",
+  "price": 300,
+  "stock": 5,
+  "createdAt": "2024-05-28T10:00:00.000Z"
+}]

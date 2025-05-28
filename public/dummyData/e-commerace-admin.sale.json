@@ -1,0 +1,165 @@
+[{
+  "_id": {
+    "$oid": "68374f4d5efab1bdb7eaba1d"
+  },
+  "productId": {
+    "$oid": "68374ecf5efab1bdb7eaba0c"
+  },
+  "quantity": 3,
+  "totalPrice": 3600,
+  "date": "2024-05-20T12:00:00.000Z"
+},
+{
+  "_id": {
+    "$oid": "68374f4d5efab1bdb7eaba1e"
+  },
+  "productId": {
+    "$oid": "68374ecf5efab1bdb7eaba0d"
+  },
+  "quantity": 5,
+  "totalPrice": 4000,
+  "date": "2024-05-21T15:00:00.000Z"
+},
+{
+  "_id": {
+    "$oid": "68374f4d5efab1bdb7eaba1f"
+  },
+  "productId": {
+    "$oid": "68374ecf5efab1bdb7eaba0e"
+  },
+  "quantity": 2,
+  "totalPrice": 1200,
+  "date": "2024-05-22T09:30:00.000Z"
+},
+{
+  "_id": {
+    "$oid": "68374f4d5efab1bdb7eaba20"
+  },
+  "productId": {
+    "$oid": "68374ecf5efab1bdb7eaba0f"
+  },
+  "quantity": 4,
+  "totalPrice": 600,
+  "date": "2024-05-22T14:00:00.000Z"
+},
+{
+  "_id": {
+    "$oid": "68374f4d5efab1bdb7eaba21"
+  },
+  "productId": {
+    "$oid": "68374ecf5efab1bdb7eaba10"
+  },
+  "quantity": 1,
+  "totalPrice": 300,
+  "date": "2024-05-23T10:00:00.000Z"
+},
+{
+  "_id": {
+    "$oid": "68374f4d5efab1bdb7eaba22"
+  },
+  "productId": {
+    "$oid": "68374ecf5efab1bdb7eaba11"
+  },
+  "quantity": 3,
+  "totalPrice": 300,
+  "date": "2024-05-23T13:00:00.000Z"
+},
+{
+  "_id": {
+    "$oid": "68374f4d5efab1bdb7eaba23"
+  },
+  "productId": {
+    "$oid": "68374ecf5efab1bdb7eaba12"
+  },
+  "quantity": 10,
+  "totalPrice": 300,
+  "date": "2024-05-24T11:00:00.000Z"
+},
+{
+  "_id": {
+    "$oid": "68374f4d5efab1bdb7eaba24"
+  },
+  "productId": {
+    "$oid": "68374ecf5efab1bdb7eaba13"
+  },
+  "quantity": 2,
+  "totalPrice": 120,
+  "date": "2024-05-25T16:00:00.000Z"
+},
+{
+  "_id": {
+    "$oid": "68374f4d5efab1bdb7eaba25"
+  },
+  "productId": {
+    "$oid": "68374ecf5efab1bdb7eaba14"
+  },
+  "quantity": 1,
+  "totalPrice": 120,
+  "date": "2024-05-25T17:30:00.000Z"
+},
+{
+  "_id": {
+    "$oid": "68374f4d5efab1bdb7eaba26"
+  },
+  "productId": {
+    "$oid": "68374ecf5efab1bdb7eaba15"
+  },
+  "quantity": 4,
+  "totalPrice": 360,
+  "date": "2024-05-26T14:00:00.000Z"
+},
+{
+  "_id": {
+    "$oid": "68374f4d5efab1bdb7eaba27"
+  },
+  "productId": {
+    "$oid": "68374ecf5efab1bdb7eaba16"
+  },
+  "quantity": 2,
+  "totalPrice": 140,
+  "date": "2024-05-26T10:00:00.000Z"
+},
+{
+  "_id": {
+    "$oid": "68374f4d5efab1bdb7eaba28"
+  },
+  "productId": {
+    "$oid": "68374ecf5efab1bdb7eaba17"
+  },
+  "quantity": 5,
+  "totalPrice": 250,
+  "date": "2024-05-27T12:00:00.000Z"
+},
+{
+  "_id": {
+    "$oid": "68374f4d5efab1bdb7eaba29"
+  },
+  "productId": {
+    "$oid": "68374ecf5efab1bdb7eaba18"
+  },
+  "quantity": 1,
+  "totalPrice": 200,
+  "date": "2024-05-27T15:00:00.000Z"
+},
+{
+  "_id": {
+    "$oid": "68374f4d5efab1bdb7eaba2a"
+  },
+  "productId": {
+    "$oid": "68374ecf5efab1bdb7eaba19"
+  },
+  "quantity": 1,
+  "totalPrice": 150,
+  "date": "2024-05-28T10:00:00.000Z"
+},
+{
+  "_id": {
+    "$oid": "68374f4d5efab1bdb7eaba2b"
+  },
+  "productId": {
+    "$oid": "68374ecf5efab1bdb7eaba1a"
+  },
+  "quantity": 2,
+  "totalPrice": 600,
+  "date": "2024-05-28T10:30:00.000Z"
+}]
